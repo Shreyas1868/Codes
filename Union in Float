@@ -1,0 +1,14 @@
+#include <stdio.h>
+union Data {
+ int number;
+ float decimal;
+};
+int main(void) {
+ union Data value;
+ value.number = 25;
+ printf("Integer value = %d\n", value.number);
+ value.decimal = 12.5f;
+ printf("Float value = %.2f\n", value.decimal);
+ printf("Both members share the same memory location.\n");
+ return 0;
+}
