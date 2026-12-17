@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main(void) {
+ int a, b, temp;
+ int *p = &a, *q = &b;
+ printf("Enter two numbers: ");
+ scanf("%d %d", p, q);
+ temp = *p;
+ *p = *q;
+ *q = temp;
+ printf("After swapping: a = %d, b = %d\n", *p, *q);
+ return 0;
+}
